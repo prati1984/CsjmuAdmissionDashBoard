@@ -1,0 +1,2 @@
+# CsjmuAdmissionDashBoard
+AI Admission Tool
